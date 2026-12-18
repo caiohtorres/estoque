@@ -4,7 +4,7 @@ import reactHooks from 'eslint-plugin-react-hooks'
 import reactRefresh from 'eslint-plugin-react-refresh'
 
 export default [
-  { ignores: ['dist'] },
+  { ignores: ['dist', 'tests/e2e'] }, // tests/e2e roda no Node, fora do app
   {
     files: ['**/*.{js,jsx}'],
     languageOptions: {

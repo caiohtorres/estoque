@@ -1,3 +1,9 @@
+-- =============================================================================
+-- ⚠️  NÃO EXECUTE ESTE ARQUIVO NUM BANCO QUE JÁ TEM DADOS.
+-- Ele recria todas as políticas (drop policy) e serve apenas para criar um banco
+-- novo e vazio. Para o banco em uso, aplique somente as migrations da pasta
+-- supabase/migrations, na ordem, seguindo supabase/COMO_APLICAR.md.
+-- =============================================================================
 create extension if not exists pgcrypto;
 
 -- Banco inicial do sistema. Este arquivo deve ser executado em um banco vazio.
